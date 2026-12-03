@@ -1,0 +1,240 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+:root {
+
+    /* IDENTIDADE VISUAL */
+
+    --primary: #E30613;
+    --primary-dark: #B50913;
+    --primary-light: #FDEBEC;
+
+    --black: #171717;
+    --white: #FFFFFF;
+
+    /* SUPERFÍCIES */
+
+    --background: #F5F5F5;
+    --surface: #FFFFFF;
+
+    /* TEXTOS */
+
+    --text: #171717;
+    --text-muted: #666666;
+    --border: #E8E8E8;
+
+    /* ESTADOS */
+
+    --success: #15803D;
+    --success-light: #E8F5E9;
+
+    --warning: #A15C00;
+    --warning-light: #FFF3DB;
+
+    --danger: #B50913;
+    --danger-light: #FDEBEC;
+
+    /* BORDAS */
+
+    --radius-sm: 8px;
+    --radius-md: 16px;
+    --radius-lg: 20px;
+    --radius-xl: 24px;
+    --radius-full: 999px;
+
+    /* TIPOGRAFIA */
+
+    --font-family: "Plus Jakarta Sans", Arial, sans-serif;
+
+    /* SOMBRAS */
+
+    --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.04);
+    --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.06);
+
+    /* DIMENSÕES */
+
+    --container-width: 1200px;
+
+}
+
+/* RESET */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    min-width: 320px;
+    min-height: 100vh;
+
+    font-family: var(--font-family);
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 1.6;
+
+    background: var(--background);
+    color: var(--text);
+
+    -webkit-font-smoothing: antialiased;
+}
+
+#root {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* TIPOGRAFIA */
+
+h1,
+h2,
+h3,
+h4 {
+    font-weight: 800;
+    line-height: 1.25;
+    letter-spacing: -0.04em;
+}
+
+p {
+    line-height: 1.6;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+ul,
+ol {
+    list-style: none;
+}
+
+/* FORMULÁRIOS */
+
+button,
+input,
+select,
+textarea {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+    font-weight: 700;
+}
+
+button:disabled {
+    cursor: not-allowed;
+    opacity: 0.6;
+}
+
+input,
+select,
+textarea {
+    color: var(--text);
+}
+
+textarea {
+    resize: vertical;
+}
+
+input::placeholder,
+textarea::placeholder {
+    color: var(--text-muted);
+}
+
+:focus-visible {
+    outline: 2px solid var(--primary);
+    outline-offset: 3px;
+}
+
+/* IMAGENS */
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+/* CONTAINER */
+
+.container {
+    width: min(var(--container-width), 92%);
+    margin: 0 auto;
+}
+
+/* CONTEÚDO PRINCIPAL */
+
+.main-content {
+    flex: 1;
+}
+
+/* BOTÕES REUTILIZÁVEIS */
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    min-height: 48px;
+    padding: 12px 24px;
+
+    border: 1px solid transparent;
+    border-radius: var(--radius-md);
+
+    font-weight: 700;
+
+    transition:
+        background-color 0.2s,
+        border-color 0.2s;
+}
+
+.btn-primary {
+    background: var(--primary);
+    color: var(--white);
+}
+
+.btn-primary:hover {
+    background: var(--primary-dark);
+}
+
+.btn-secondary {
+    background: var(--black);
+    color: var(--white);
+}
+
+.btn-secondary:hover {
+    background: #333333;
+}
+
+.btn-outline {
+    background: transparent;
+    color: var(--text);
+    border-color: var(--border);
+}
+
+.btn-outline:hover {
+    background: var(--background);
+}
+
+/* ACESSIBILIDADE */
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        transition: none !important;
+        animation: none !important;
+    }
+}
