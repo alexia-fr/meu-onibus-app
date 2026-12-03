@@ -1486,3 +1486,163 @@
         margin-left: 0;
     }
 }
+
+/* ========================================
+   CORREÇÃO DO CABEÇALHO
+======================================== */
+
+.header {
+    width: 100%;
+    background: #FFFFFF;
+    border-bottom: 1px solid #E8E8E8;
+}
+
+.header .header-content {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 100px;
+    padding: 20px 0;
+    gap: 40px;
+}
+
+/* IDENTIDADE VISUAL */
+
+.header .brand {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-shrink: 0;
+    text-decoration: none;
+}
+
+.header .brand-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 52px;
+    height: 52px;
+    flex-shrink: 0;
+    border-radius: 16px;
+    background: #E30613;
+    color: #FFFFFF;
+}
+
+.header .brand-text {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+}
+
+.header .brand-name {
+    display: block;
+    font-size: 28px;
+    font-weight: 800;
+    line-height: 1.15;
+    letter-spacing: -1px;
+    color: #171717;
+}
+
+.header .brand-name span {
+    color: #E30613;
+}
+
+.header .brand-subtitle {
+    display: block;
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 1.5;
+    letter-spacing: 0.2px;
+    color: #666666;
+}
+
+/* NAVEGAÇÃO */
+
+.header .navigation {
+    display: flex;
+    position: static;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 32px;
+    width: auto;
+    padding: 0;
+    background: transparent;
+    box-shadow: none;
+    border: none;
+}
+
+.header .navigation>a {
+    white-space: nowrap;
+}
+
+.header .navigation .btn {
+    margin: 0;
+    padding: 14px 24px;
+}
+
+.mobile-menu-button {
+    display: none !important;
+}
+
+/* ESPAÇAMENTO DA HERO */
+
+.hero {
+    padding: 64px 0;
+}
+
+.hero .hero-content {
+    gap: 48px;
+}
+
+.hero .hero-information {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 24px;
+}
+
+.hero .hero-information h1 {
+    line-height: 1.15;
+    margin: 0;
+}
+
+.hero .hero-information p {
+    line-height: 1.7;
+    margin: 0;
+}
+
+/* DISPOSITIVOS MÓVEIS */
+
+@media (max-width: 768px) {
+
+    .header .header-content {
+        flex-direction: column;
+        align-items: center;
+        gap: 24px;
+        padding: 24px 0;
+    }
+
+    .header .navigation {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+        width: 100%;
+    }
+
+    .header .navigation .btn {
+        padding: 12px 18px;
+    }
+
+    .hero {
+        padding: 40px 0;
+    }
+
+    .hero .hero-information {
+        gap: 20px;
+    }
+}
